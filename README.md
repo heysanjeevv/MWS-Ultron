@@ -46,7 +46,7 @@ Built for **Markets with Sanjeevv (MWS)**.
 You need: a Mac with Apple Silicon (M1 or newer), macOS 14 or later, and Python 3.12.
 
 ```bash
-git clone https://github.com/<your-username>/MWS-Ultron.git
+git clone https://github.com/heysanjeevv/MWS-Ultron.git
 cd MWS-Ultron
 zsh start.sh
 ```
