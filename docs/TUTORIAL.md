@@ -21,7 +21,7 @@ This guide takes you from download to your first spoken market answer. It takes 
 
 **Option A, with git:**
 ```bash
-git clone https://github.com/<your-username>/MWS-Ultron.git
+git clone https://github.com/heysanjeevv/MWS-Ultron.git
 cd MWS-Ultron
 ```
 
